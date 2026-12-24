@@ -1,0 +1,28 @@
+# 密钥与凭证
+.env
+*.pem
+*.key
+*.p12
+secrets.*
+credentials.*
+
+# 缓存与依赖
+__pycache__/
+*.pyc
+.cache/
+node_modules/
+.pytest_cache/
+
+# 日志与临时文件
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# 大文件与压缩包
+*.zip
+*.tar
+*.gz
+*.mp4
+*.mov
+*.iso
