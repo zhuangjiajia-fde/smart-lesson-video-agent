@@ -12,6 +12,8 @@ __pycache__/
 .cache/
 node_modules/
 .pytest_cache/
+.tools/
+.hyperframes/
 
 # 日志与临时文件
 *.log
@@ -19,10 +21,16 @@ node_modules/
 Thumbs.db
 .DS_Store
 
-# 大文件与压缩包
+# 临时音频（微课工程 assets/ 内的配音需入库，只忽略根目录试听文件）
+/audio/
+/tts_*.wav
+
+# 大文件与压缩包（需要入库的成片在下方显式放行）
 *.zip
 *.tar
 *.gz
 *.mp4
 *.mov
 *.iso
+!hyperframes-lesson/renders/tts-vs-duplex.mp4
+!hyperframes-minimal/renders/minimal.mp4

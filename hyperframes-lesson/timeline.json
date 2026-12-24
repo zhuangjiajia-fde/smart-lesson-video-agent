@@ -1,0 +1,49 @@
+{
+  "title": "TTS 和双工语音的区别",
+  "voice": "longanlingxin_v3.1",
+  "output": "tts-vs-duplex.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "gap": 0.3,
+  "tail": 0.3,
+  "total_duration": 16.0,
+  "shots": [
+    {
+      "index": 1,
+      "text": "一句话要念出来，交给语音合成。",
+      "audio": "line-01.wav",
+      "duration": 3.12,
+      "start": 0.0,
+      "type": "wave",
+      "composition": "compositions/shot-01-wave.html"
+    },
+    {
+      "index": 2,
+      "text": "它照着稿子读，不会接着你的话往下聊。",
+      "audio": "line-02.wav",
+      "duration": 3.12,
+      "start": 3.42,
+      "type": "script",
+      "composition": "compositions/shot-02-script.html"
+    },
+    {
+      "index": 3,
+      "text": "另一种叫双工模型：它会边听边回应，你插话时还会停下来。",
+      "audio": "line-03.wav",
+      "duration": 5.92,
+      "start": 6.84,
+      "type": "duplex",
+      "composition": "compositions/shot-03-duplex.html"
+    },
+    {
+      "index": 4,
+      "text": "一个像播音员，一个像面试官。",
+      "audio": "line-04.wav",
+      "duration": 2.64,
+      "start": 13.06,
+      "type": "compare",
+      "composition": "compositions/shot-04-compare.html"
+    }
+  ]
+}

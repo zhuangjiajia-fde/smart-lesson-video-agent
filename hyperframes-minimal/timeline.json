@@ -1,0 +1,22 @@
+{
+  "title": "最小示例：一句话配音",
+  "voice": "longanlingxin_v3.1",
+  "output": "minimal.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "gap": 0.3,
+  "tail": 0.3,
+  "total_duration": 2.78,
+  "shots": [
+    {
+      "index": 1,
+      "text": "语音合成，让文字开口说话。",
+      "audio": "line-01.wav",
+      "duration": 2.48,
+      "start": 0.0,
+      "type": "wave",
+      "composition": "compositions/shot-01-wave.html"
+    }
+  ]
+}

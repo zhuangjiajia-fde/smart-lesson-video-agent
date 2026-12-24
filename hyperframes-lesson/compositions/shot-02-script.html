@@ -1,0 +1,111 @@
+<template>
+  <style>
+    #shot-02,
+    #shot-02 * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    #shot-02 {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #10233f;
+      color: #ffffff;
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+    #shot-02 .kicker {
+      position: absolute;
+      top: 46px;
+      left: 60px;
+      font-size: 21px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: #a9c1d9;
+    }
+    #shot-02 .center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 26px;
+      padding-bottom: 86px;
+    }
+    #shot-02 .subtitle {
+      position: absolute;
+      left: 50%;
+      bottom: 58px;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      font-size: 34px;
+      font-weight: 600;
+      line-height: 1.3;
+      letter-spacing: 0.01em;
+      color: #ffffff;
+      background: rgba(4, 13, 26, 0.62);
+      padding: 10px 26px;
+      border-radius: 10px;
+    }
+    #shot-02 .script-card {
+      position: relative;
+      width: 620px;
+      background: #16304f;
+      border: 2px solid rgba(169, 193, 217, 0.25);
+      border-radius: 18px;
+      padding: 26px 36px 34px;
+    }
+    #shot-02 .script-head {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: #a9c1d9;
+    }
+    #shot-02 .rows {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    #shot-02 .row {
+      position: relative;
+      height: 18px;
+      border-radius: 9px;
+      background: #2b4a6f;
+      overflow: hidden;
+    }
+    #shot-02 .row i {
+      position: absolute;
+      inset: 0;
+      display: block;
+      border-radius: 9px;
+      background: rgba(94, 234, 212, 0.6);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+    }
+    #shot-02 .row-1 { width: 92%; }
+    #shot-02 .row-2 { width: 100%; }
+    #shot-02 .row-3 { width: 68%; }
+  </style>
+  <div id="shot-02" data-composition-id="shot-02" data-width="1280" data-height="720">
+    <div class="kicker">02 · 照着稿子读</div>
+    <div class="center">
+      <div class="script-card">
+        <div class="script-head">稿 子</div>
+        <div class="rows">
+          <div class="row row-1"><i></i></div>
+          <div class="row row-2"><i></i></div>
+          <div class="row row-3"><i></i></div>
+        </div>
+      </div>
+    </div>
+    <div class="subtitle">它照着稿子读，不会接着你的话往下聊。</div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot-02 .row i", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power1.inOut", stagger: 0.4 }, 0.35);
+    window.__timelines["shot-02"] = tl;
+  </script>
+</template>

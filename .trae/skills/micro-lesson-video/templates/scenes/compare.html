@@ -1,0 +1,118 @@
+<template>
+  <style>
+    #{{ID}},
+    #{{ID}} * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    #{{ID}} {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #10233f;
+      color: #ffffff;
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+    #{{ID}} .kicker {
+      position: absolute;
+      top: 46px;
+      left: 60px;
+      font-size: 21px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: #a9c1d9;
+    }
+    #{{ID}} .center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 26px;
+      padding-bottom: 86px;
+    }
+    #{{ID}} .subtitle {
+      position: absolute;
+      left: 50%;
+      bottom: 58px;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      font-size: 34px;
+      font-weight: 600;
+      line-height: 1.3;
+      letter-spacing: 0.01em;
+      color: #ffffff;
+      background: rgba(4, 13, 26, 0.62);
+      padding: 10px 26px;
+      border-radius: 10px;
+    }
+    #{{ID}} .compare {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    #{{ID}} .card {
+      width: 372px;
+      padding: 28px 24px 30px;
+      border-radius: 20px;
+      background: #16304f;
+      border: 3px solid transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      text-align: center;
+    }
+    #{{ID}} .card-a { border-color: #5eead4; }
+    #{{ID}} .card-b { border-color: #fbbf24; }
+    #{{ID}} .card-tag {
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: #a9c1d9;
+    }
+    #{{ID}} .card-big {
+      font-size: 54px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+    #{{ID}} .card-sub {
+      font-size: 22px;
+      color: #c7d6e6;
+    }
+    #{{ID}} .vs {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #a9c1d9;
+    }
+  </style>
+  <div id="{{ID}}" data-composition-id="{{ID}}" data-width="{{WIDTH}}" data-height="{{HEIGHT}}">
+    <div class="kicker">{{KICKER}}</div>
+    <div class="center">
+      <div class="compare">
+        <div class="card card-a">
+          <div class="card-tag">TTS 语音合成</div>
+          <div class="card-big">播音员</div>
+          <div class="card-sub">照着稿子念</div>
+        </div>
+        <div class="vs">VS</div>
+        <div class="card card-b">
+          <div class="card-tag">双工模型</div>
+          <div class="card-big">面试官</div>
+          <div class="card-sub">边听边回应</div>
+        </div>
+      </div>
+    </div>
+    <div class="subtitle">{{TEXT}}</div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+{{TIMELINE}}
+    window.__timelines["{{ID}}"] = tl;
+  </script>
+</template>

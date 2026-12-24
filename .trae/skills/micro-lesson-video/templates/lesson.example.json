@@ -1,0 +1,6 @@
+{
+  "title": "最小示例：一句话配音",
+  "voice": "longanlingxin_v3.1",
+  "output": "minimal.mp4",
+  "lines": ["语音合成，让文字开口说话。"]
+}
