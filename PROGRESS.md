@@ -40,3 +40,9 @@
 - 项目迁移到新电脑后，`.tools` 便携环境（便携 Node、便携 ffmpeg/ffprobe、chrome-headless-shell）可用，`node_modules/hyperframes` 0.10.68 就绪。
 - 以 `--skip-tts` 模式完成 micro-lesson-video skill 最小重跑：`hyperframes-minimal/renders/minimal.mp4` 重建并渲染成功，check 通过，验收 16/16 项通过；未调用 TTS API。
 - 用便携 ffprobe 核验 `hyperframes-lesson/renders/tts-vs-duplex.mp4`：16.000s、1280×720、30fps、480 帧、H.264 + AAC 48kHz 立体声，规格与迁移前一致。
+
+## 2026-12-31 新机器（D盘）
+- Git 2.56.1 已装，历史完整，提交 9f2f870
+- DSH 重装 0.4.0-rc.2，自定义提供商 zhuangjiajia（deepseek-v4.1-flash，百炼工作空间端点）已配置
+- headless 冒烟通过：exit 0，provider zhuangjiajia / model deepseek-v4.1-flash，无缺 Key
+- 注意：dsh headless 需写 ~/.dsh，只读沙箱会 EPERM，需普通进程运行
