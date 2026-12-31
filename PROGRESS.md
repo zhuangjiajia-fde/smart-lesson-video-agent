@@ -46,3 +46,11 @@
 - DSH 重装 0.4.0-rc.2，自定义提供商 zhuangjiajia（deepseek-v4.1-flash，百炼工作空间端点）已配置
 - headless 冒烟通过：exit 0，provider zhuangjiajia / model deepseek-v4.1-flash，无缺 Key
 - 注意：dsh headless 需写 ~/.dsh，只读沙箱会 EPERM，需普通进程运行
+
+## 2027-01-01 交付完成
+- 三项交付全部完成：
+  1. 成片 `hyperframes-lesson/renders/tts-vs-duplex.mp4`：16.17s、1280×720、30fps、H.264 + AAC，四镜 + 字幕；
+  2. 智能体应用 `agent-app/make_video.py` 端到端跑通（输入 `agent-app/inputs/test-01.json`，ffprobe 校验 `passed: true`）；
+  3. GitHub 公开仓库已推送成功：https://github.com/zhuangjiajia-fde/smart-lesson-video-agent （main 分支，114 个对象，3.03 MiB）。
+- 账号名 `zhuangjiajia-fde` 已可交老师。
+- 后续可选待办：清理 `hyperframes-demo`、`hello.py`；PAT 30 天后需重新生成。
