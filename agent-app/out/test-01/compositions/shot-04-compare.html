@@ -1,0 +1,120 @@
+<template>
+  <style>
+    #shot-04,
+    #shot-04 * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    #shot-04 {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #10233f;
+      color: #ffffff;
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+    #shot-04 .kicker {
+      position: absolute;
+      top: 46px;
+      left: 60px;
+      font-size: 21px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: #a9c1d9;
+    }
+    #shot-04 .center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 26px;
+      padding-bottom: 86px;
+    }
+    #shot-04 .subtitle {
+      position: absolute;
+      left: 50%;
+      bottom: 58px;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      font-size: 34px;
+      font-weight: 600;
+      line-height: 1.3;
+      letter-spacing: 0.01em;
+      color: #ffffff;
+      background: rgba(4, 13, 26, 0.62);
+      padding: 10px 26px;
+      border-radius: 10px;
+    }
+    #shot-04 .compare {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    #shot-04 .card {
+      width: 372px;
+      padding: 28px 24px 30px;
+      border-radius: 20px;
+      background: #16304f;
+      border: 3px solid transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      text-align: center;
+    }
+    #shot-04 .card-a { border-color: #5eead4; }
+    #shot-04 .card-b { border-color: #fbbf24; }
+    #shot-04 .card-tag {
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: #a9c1d9;
+    }
+    #shot-04 .card-big {
+      font-size: 54px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+    #shot-04 .card-sub {
+      font-size: 22px;
+      color: #c7d6e6;
+    }
+    #shot-04 .vs {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #a9c1d9;
+    }
+  </style>
+  <div id="shot-04" data-composition-id="shot-04" data-width="1280" data-height="720">
+    <div class="kicker">04 · 两种角色</div>
+    <div class="center">
+      <div class="compare">
+        <div class="card card-a">
+          <div class="card-tag">TTS 语音合成</div>
+          <div class="card-big">播音员</div>
+          <div class="card-sub">照着稿子念</div>
+        </div>
+        <div class="vs">VS</div>
+        <div class="card card-b">
+          <div class="card-tag">双工模型</div>
+          <div class="card-big">面试官</div>
+          <div class="card-sub">边听边回应</div>
+        </div>
+      </div>
+    </div>
+    <div class="subtitle">一个像播音员，一个像面试官。</div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot-04 .card-a", { x: -70, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power2.out" }, 0.18);
+    tl.fromTo("#shot-04 .card-b", { x: 70, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power2.out" }, 0.18);
+    tl.fromTo("#shot-04 .vs", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power1.out" }, 0.18);
+    window.__timelines["shot-04"] = tl;
+  </script>
+</template>

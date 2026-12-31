@@ -1,0 +1,130 @@
+<template>
+  <style>
+    #shot-03,
+    #shot-03 * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    #shot-03 {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #10233f;
+      color: #ffffff;
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+    #shot-03 .kicker {
+      position: absolute;
+      top: 46px;
+      left: 60px;
+      font-size: 21px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: #a9c1d9;
+    }
+    #shot-03 .center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 26px;
+      padding-bottom: 86px;
+    }
+    #shot-03 .subtitle {
+      position: absolute;
+      left: 50%;
+      bottom: 58px;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      font-size: 34px;
+      font-weight: 600;
+      line-height: 1.3;
+      letter-spacing: 0.01em;
+      color: #ffffff;
+      background: rgba(4, 13, 26, 0.62);
+      padding: 10px 26px;
+      border-radius: 10px;
+    }
+    #shot-03 .duo {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+    }
+    #shot-03 .node {
+      width: 208px;
+      height: 208px;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: #16304f;
+      border: 3px solid #2b4a6f;
+    }
+    #shot-03 .node.listen { border-color: #5eead4; }
+    #shot-03 .node.speak { border-color: #fbbf24; }
+    #shot-03 .node-title {
+      font-size: 46px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+    #shot-03 .node-sub {
+      font-size: 20px;
+      color: #a9c1d9;
+    }
+    #shot-03 .link {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      font-size: 34px;
+      font-weight: 700;
+      color: #a9c1d9;
+      line-height: 1.05;
+    }
+    #shot-03 .chip {
+      padding: 10px 28px;
+      border-radius: 999px;
+      font-size: 24px;
+      font-weight: 600;
+      color: #fde68a;
+      background: rgba(251, 191, 36, 0.14);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+    }
+  </style>
+  <div id="shot-03" data-composition-id="shot-03" data-width="1280" data-height="720">
+    <div class="kicker">03 · 双工模型</div>
+    <div class="center">
+      <div class="duo">
+        <div class="node listen">
+          <div class="node-title">听</div>
+          <div class="node-sub">持续接收</div>
+        </div>
+        <div class="link">
+          <span>→</span>
+          <span>←</span>
+        </div>
+        <div class="node speak">
+          <div class="node-title">回应</div>
+          <div class="node-sub">边说边听</div>
+        </div>
+      </div>
+      <div class="chip">插话时立即停下来</div>
+    </div>
+    <div class="subtitle">另一种叫双工模型：它会边听边回应，你插话时还会停下来。</div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot-03 .listen", { boxShadow: "0 0 0 0 rgba(94,234,212,0)" }, { boxShadow: "0 0 0 12px rgba(94,234,212,0.30)", duration: 0.32, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0.35);
+    tl.fromTo("#shot-03 .speak", { boxShadow: "0 0 0 0 rgba(251,191,36,0)" }, { boxShadow: "0 0 0 12px rgba(251,191,36,0.32)", duration: 0.32, yoyo: true, repeat: 1, ease: "sine.inOut" }, 1.35);
+    tl.fromTo("#shot-03 .listen", { boxShadow: "0 0 0 0 rgba(94,234,212,0)" }, { boxShadow: "0 0 0 12px rgba(94,234,212,0.30)", duration: 0.32, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, 2.35);
+    tl.fromTo("#shot-03 .speak", { boxShadow: "0 0 0 0 rgba(251,191,36,0)" }, { boxShadow: "0 0 0 12px rgba(251,191,36,0.32)", duration: 0.32, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, 3.35);
+    window.__timelines["shot-03"] = tl;
+  </script>
+</template>

@@ -1,0 +1,69 @@
+{
+  "model": "qwen-audio-3.1-tts-plus",
+  "voice": "longanlingxin_v3.1",
+  "voice_name": "龙安灵心",
+  "env_file": "D:\\作业\\FDE-智能体开发\\智能体开发-Trae\\.env",
+  "generated_at": "2026-12-31T19:57:31",
+  "items": [
+    {
+      "duration": 3.12,
+      "sample_rate": 24000,
+      "channels": 1,
+      "bits": 16,
+      "bytes": 149804,
+      "peak": 11079,
+      "rms": 2251,
+      "tail_peak": 8,
+      "text": "一句话要念出来，交给语音合成。",
+      "request_id": "bd201e91-536b-92c3-87ad-6d8a88e32252",
+      "characters": 28,
+      "index": 1,
+      "file": "line-01.wav"
+    },
+    {
+      "duration": 3.28,
+      "sample_rate": 24000,
+      "channels": 1,
+      "bits": 16,
+      "bytes": 157484,
+      "peak": 14327,
+      "rms": 2432,
+      "tail_peak": 12,
+      "text": "它照着稿子读，不会接着你的话往下聊。",
+      "request_id": "e35e4295-3228-93fb-b264-5d4799c8bfba",
+      "characters": 34,
+      "index": 2,
+      "file": "line-02.wav"
+    },
+    {
+      "duration": 5.92,
+      "sample_rate": 24000,
+      "channels": 1,
+      "bits": 16,
+      "bytes": 284204,
+      "peak": 11679,
+      "rms": 2290,
+      "tail_peak": 8,
+      "text": "另一种叫双工模型：它会边听边回应，你插话时还会停下来。",
+      "request_id": "cbae986e-6e78-9307-ac8e-f625909cb6d6",
+      "characters": 51,
+      "index": 3,
+      "file": "line-03.wav"
+    },
+    {
+      "duration": 2.64,
+      "sample_rate": 24000,
+      "channels": 1,
+      "bits": 16,
+      "bytes": 126764,
+      "peak": 10871,
+      "rms": 2539,
+      "tail_peak": 8,
+      "text": "一个像播音员，一个像面试官。",
+      "request_id": "2d6541e5-7745-9bca-b0e0-806fbf91b4a7",
+      "characters": 26,
+      "index": 4,
+      "file": "line-04.wav"
+    }
+  ]
+}
