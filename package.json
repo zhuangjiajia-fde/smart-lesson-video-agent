@@ -1,0 +1,12 @@
+{
+  "name": "hyperframes-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local HyperFrames runtime and test composition",
+  "scripts": {
+    "render:test": "hyperframes render hyperframes-demo --output hyperframes-demo/renders/first-test.mp4"
+  },
+  "devDependencies": {
+    "hyperframes": "^0.10.68"
+  }
+}

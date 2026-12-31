@@ -1,6 +1,6 @@
 # 项目进度（PROGRESS）
 
-> 最后更新：2026-12-24
+> 最后更新：2026-12-25
 
 ## 已完成
 
@@ -34,3 +34,9 @@
 - [ ] 盘点本机已安装的代码执行 harness / 运行时（pi runtime、codex、opencode、claude code 等是否可用及版本），输出对比结果；暂不安装新东西。
 - [ ] 方案一：智能体应用。
 - [ ] GitHub 公开仓库（创建并推送，需先确认再执行）。
+
+## 迁移复验
+
+- 项目迁移到新电脑后，`.tools` 便携环境（便携 Node、便携 ffmpeg/ffprobe、chrome-headless-shell）可用，`node_modules/hyperframes` 0.10.68 就绪。
+- 以 `--skip-tts` 模式完成 micro-lesson-video skill 最小重跑：`hyperframes-minimal/renders/minimal.mp4` 重建并渲染成功，check 通过，验收 16/16 项通过；未调用 TTS API。
+- 用便携 ffprobe 核验 `hyperframes-lesson/renders/tts-vs-duplex.mp4`：16.000s、1280×720、30fps、480 帧、H.264 + AAC 48kHz 立体声，规格与迁移前一致。

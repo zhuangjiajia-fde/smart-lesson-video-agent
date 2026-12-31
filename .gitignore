@@ -34,3 +34,4 @@ Thumbs.db
 *.iso
 !hyperframes-lesson/renders/tts-vs-duplex.mp4
 !hyperframes-minimal/renders/minimal.mp4
+hyperframes-minimal/renders/.minimal.hf-transaction-*/
